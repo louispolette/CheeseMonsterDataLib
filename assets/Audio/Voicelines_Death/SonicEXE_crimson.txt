@@ -1,0 +1,1 @@
+[["I'll paint these walls CRIMSON with your blood.", 0], ["...", 3.3], ["Crimson...", 4.2], ["I think I like that name.", 5.8]]

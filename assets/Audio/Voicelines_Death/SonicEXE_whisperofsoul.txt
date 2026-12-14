@@ -1,0 +1,1 @@
+[["Left as nothing,", 0], ["but a whisper of soul.", 1.2]]

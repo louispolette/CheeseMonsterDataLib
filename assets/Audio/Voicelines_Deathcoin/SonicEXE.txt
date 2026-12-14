@@ -1,0 +1,1 @@
+[["You cant kill a GOD!", 0], ["...", 2], ["Oh wait.", 2.8], ["You just did.", 3.4]]
