@@ -1,1 +1,0 @@
-[["I will eat-", 0], ["-your hat-!", 1.6], ["HEART!", 2.8], ["I mean heart.", 3.4]]
