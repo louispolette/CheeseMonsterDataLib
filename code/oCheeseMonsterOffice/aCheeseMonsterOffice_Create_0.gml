@@ -21,3 +21,5 @@ CheeseStretchSound = undefined;
 BreathFrame = 0;
 Mode = "Hidden";
 Debug1 = 0;
+
+sprite_index = #s("CheeseMonsterOffice")
