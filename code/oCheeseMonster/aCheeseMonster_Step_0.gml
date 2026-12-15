@@ -1,5 +1,10 @@
 /// IMPORT
 
+if (keyboard_check(vk_shift) && keyboard_check(vk_numpad0)) // DEBUG
+{
+    SpawnTimer = 0;
+}
+
 AI = global.AILevels[ID];
 if (CurrentPhase == "Reset")
 {
@@ -26,7 +31,7 @@ if (CurrentPhase == "Wait")
         var SpawnRandomOffset = random_range(-RandomXSpawnRange, RandomXSpawnRange);
         CurrentSide = irandom_range(-1, 1);
 
-        if (character_active(UnknownEnum.Value_24))
+        if (character_active(24))
         {
             if (CurrentSide == oNightmarionne.Side)
             {
@@ -59,9 +64,4 @@ if (CurrentPhase == "InOffice")
     {
         KillTimer += 0.016666666666666666;
     }
-}
-
-enum UnknownEnum
-{
-    Value_24 = 24
 }
