@@ -57,10 +57,10 @@ if (Mode == "Idle")
         image_yscale = 1 * ScaleFactor;
         image_xscale = 1 * ScaleFactor;
 
-        audio_play_sound(sfxCheeseGrab, 15, false, 2);
+        audio_play_sound(#sfx("CheeseGrab"), 15, false, 2);
         audio_stop_sound(CheeseSound);
 
-        CheeseStretchSound = audio_play_sound(sfxCheeseStretch, 15, true);
+        CheeseStretchSound = audio_play_sound(#sfx("CheeseStretch"), 15, true);
         Mode = "Stretched";
     }
 }
@@ -92,7 +92,7 @@ if (Mode == "Stretched")
     {
         if (CurrentPullFactor >= (MaxPullFactor * 0.9))
         {
-            audio_play_sound(sfxCheeseRelease, 10, false);
+            audio_play_sound(#sfx("CheeseRelease"), 10, false);
             Mode = "SlingDelay";
             SlingDelayFrame = 0;
             SlingY = y;
