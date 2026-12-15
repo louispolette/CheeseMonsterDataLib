@@ -18,9 +18,9 @@ ExtrasDesc: ["One of the fellow members of the knockoff band, this cheese monstr
 
 Voicelines: 
 {
-	Selection: #voc("Cheese_Intro"),
+	Selection: #voc("Cheese_Selection"),
 	DeathQuips: [#voc("Cheese_Deathquip1"), #voc("Cheese_Deathquip2"), #voc("Cheese_Deathquip3"),],
-	Deathcoin: #voc("Cheese_Die")
+	Deathcoin: #voc("Cheese_Deathcoin")
 },
 
 Scream: #sfx("JumpscarePizza"),
