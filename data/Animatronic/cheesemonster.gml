@@ -2,6 +2,8 @@ Name: "Cheese Monster",
 Mechanic: "Click and drag him all the way down when you see or hear him in your office.",
 Tips: ["Listen for a goopy sound to know if he's in your office and on which side", "If you know from which side he's coming, you can stretch him before he's even visible"],
 
+Tags: ["SupportsSkins"],
+
 JumpscareSprite: #s("Jumpscare_CheeseMonster"),
 SalvageSprite: #s("CheeseMonster_SalvageLoc"),
 Tile: #s("Tile_CheeseMonster"),
