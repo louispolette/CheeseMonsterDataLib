@@ -50,7 +50,7 @@ if (CurrentPhase == "InOffice")
 {
     if (OfficeInstance.Mode == "Splat")
     {
-        reverb_sound(#sfx("CheeseHit"), 500 * CurrentSide, 100, false, 1);
+        reverb_sound(SOUND_CheeseHit, 500 * CurrentSide, 100, false, 1);
         block_tokens();
         CurrentPhase = "Reset";
         OfficeInstance.Mode = "Hidden";

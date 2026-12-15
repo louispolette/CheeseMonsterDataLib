@@ -4,7 +4,7 @@ if (!instance_exists(#o("CheeseMonster")))
 {
     if (CheeseSound != undefined && audio_is_playing(CheeseSound))
     {
-        audio_stop_sound(#sfx("CheeseDescend"));
+        audio_stop_sound(CheeseSound); // Test if this works
     }
 
     instance_destroy();
@@ -40,7 +40,7 @@ if (Mode == "Idle")
 
     if (CheeseSound == undefined || !audio_is_playing(CheeseSound))
     {
-        CheeseSound = simple_sound(#sfx("CheeseDescend"), Owner.CurrentSide * 2000, -200, true, 0, 15);
+        CheeseSound = simple_sound(Owner.SOUND_CheeseDescend, Owner.CurrentSide * 2000, -200, true, 0, 15);
     }
 
     else
@@ -57,10 +57,10 @@ if (Mode == "Idle")
         image_yscale = 1 * ScaleFactor;
         image_xscale = 1 * ScaleFactor;
 
-        audio_play_sound(#sfx("CheeseGrab"), 15, false, 2);
+        audio_play_sound(Owner.SOUND_CheeseGrab, 15, false, 2);
         audio_stop_sound(CheeseSound);
 
-        CheeseStretchSound = audio_play_sound(#sfx("CheeseStretch"), 15, true);
+        CheeseStretchSound = audio_play_sound(Owner.SOUND_CheeseStretch, 15, true);
         Mode = "Stretched";
     }
 }
@@ -92,7 +92,7 @@ if (Mode == "Stretched")
     {
         if (CurrentPullFactor >= (MaxPullFactor * 0.9))
         {
-            audio_play_sound(#sfx("CheeseRelease"), 10, false);
+            audio_play_sound(Owner.SOUND_CheeseRelease, 10, false);
             Mode = "SlingDelay";
             SlingDelayFrame = 0;
             SlingY = y;
